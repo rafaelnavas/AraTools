@@ -1,8 +1,11 @@
 #' Read and plot subbasins and reaches
-#' @param shapes_dir Path to the directory containing the shapefiles. The directory must include rivs1.shp and subs1.shp.
-
-
-# shapes_dir = "C:/Users/rafae/Documents/R_projects/Arapey54/arapey_20260326/Watershed/Shapes"
+#'
+#' @param shapes_dir Path to the directory containing the shapefiles.
+#'   The directory must include `rivs1.shp` and `subs1.shp`.
+#'
+#' @return A mapview object.
+#'
+#' @export
 
 plot_basin = function(shapes_dir){
   rivs1 = sf::read_sf(file.path(shapes_dir,"rivs1.shp"))

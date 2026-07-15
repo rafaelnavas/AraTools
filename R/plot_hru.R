@@ -1,6 +1,12 @@
 #' Read and plot hrus
 #' @param shapes_dir Path to the directory containing the shapefiles. The directory must include rivs1.shp and subs1.shp.
 #' @param swat_dir Path to the TxtInOut
+#'
+#' @return A mapview object.
+#'
+#' @export
+#'
+
 
 # shapes_dir = "C:/Users/rafae/Documents/R_projects/Arapey54/arapey_20260326/Watershed/Shapes"
 # swat_dir = "C:/Users/rafae/Documents/R_projects/Arapey54/arapey_20260326/ArapetCAL_v7/ArapetCAL_v7"

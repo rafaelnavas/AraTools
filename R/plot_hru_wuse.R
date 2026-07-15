@@ -2,9 +2,13 @@
 #' @param shapes_dir Path to the directory containing the shapefiles. The directory must include rivs1.shp and subs1.shp.
 #' @param swat_dir Path to the TxtInOut
 #' @param year Year to compute total irrigation (mm)
+#'
+#' @return A mapview object.
+#'
+#' @export
 
-shapes_dir = "C:/Users/rafae/Documents/R_projects/Arapey54/arapey_20260326/Watershed/Shapes"
-swat_dir = "C:/Users/rafae/Documents/R_projects/Arapey54/arapey_20260326/ArapetCAL_v7/ArapetCAL_v7"
+# shapes_dir = "C:/Users/rafae/Documents/R_projects/Arapey54/arapey_20260326/Watershed/Shapes"
+# swat_dir = "C:/Users/rafae/Documents/R_projects/Arapey54/arapey_20260326/ArapetCAL_v7/ArapetCAL_v7"
 
 plot_hru_wuse = function(shapes_dir, swat_dir, year){
   rivs1 = sf::read_sf(file.path(shapes_dir,"rivs1.shp"))
